@@ -84,12 +84,23 @@ It's a little nod to <a href="https://github.com/syasy00/TurtleMobileApp"><stron
 ## GitHub activity
 
 <p align="center">
-  <a href="https://github.com/syasy00?tab=repositories"><img src="https://github-stats-extended.vercel.app/api/top-langs/?username=syasy00&amp;layout=compact&amp;langs_count=6&amp;theme=radical" width="38%" alt="Languages in my public repositories"></a>
-  <a href="https://github.com/syasy00"><img src="https://github-stats-extended.vercel.app/api?username=syasy00&amp;show_icons=true&amp;theme=radical" width="59%" alt="My GitHub statistics"></a>
+  <a href="https://github.com/syasy00?tab=overview"><img src="activity.svg" width="100%" alt="On Repeat — a dated snapshot of my contributions, commits, streaks and most used languages"></a>
+</p>
+
+<details>
+<summary><strong>View live GitHub stats</strong></summary>
+
+<p align="center">
+  <a href="https://github.com/syasy00?tab=repositories"><img src="https://github-stats-extended.vercel.app/api/top-langs/?username=syasy00&amp;layout=donut&amp;langs_count=6&amp;card_width=495&amp;hide_border=true&amp;bg_color=161817&amp;text_color=F7F6EE&amp;title_color=DCFF70&amp;icon_color=FF9FB7" width="495" alt="Most used languages in my public repositories"></a>
 </p>
 <p align="center">
-  <a href="https://github.com/syasy00"><img src="https://streak-stats.demolab.com/?user=syasy00&amp;theme=radical" width="495" alt="My GitHub contributions and streaks"></a>
+  <a href="https://github.com/syasy00"><img src="https://github-stats-extended.vercel.app/api?username=syasy00&amp;hide_rank=true&amp;show_icons=true&amp;card_width=495&amp;hide_border=true&amp;bg_color=161817&amp;text_color=F7F6EE&amp;title_color=DCFF70&amp;icon_color=FF9FB7" width="495" alt="My current GitHub statistics"></a>
 </p>
+<p align="center">
+  <a href="https://github.com/syasy00"><img src="https://streak-stats.demolab.com/?user=syasy00&amp;hide_border=true&amp;background=161817&amp;ring=FF9FB7&amp;fire=DCFF70&amp;currStreakNum=F7F6EE&amp;currStreakLabel=DCFF70&amp;sideNums=F7F6EE&amp;sideLabels=DCFF70&amp;dates=F7F6EE&amp;stroke=FF9FB7" width="495" alt="My GitHub contributions and streaks"></a>
+</p>
+
+</details>
 
 ---
 
