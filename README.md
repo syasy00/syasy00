@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="syusyi.gif" width="100%" alt="Hi, I'm Syasya! A little turtle in pink headphones codes beside an iced Americano at sunset.">
+  <img src="syasya.gif" width="100%" alt="Hi, I'm Syasya! A little turtle in pink headphones codes beside an iced Americano at sunset.">
 </p>
 
 <h3 align="center">Nursyasya Aina &nbsp;·&nbsp; Software Development &amp; Data Analytics</h3>
