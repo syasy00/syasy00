@@ -1,14 +1,14 @@
 <p align="center">
-  <img src="pixels/syusyi.gif" width="100%" alt="Hi, I'm Syusyi! A little turtle in pink headphones codes beside an iced Americano at sunset.">
+  <img src="syusyi.gif" width="100%" alt="Hi, I'm Syusyi! A little turtle in pink headphones codes beside an iced Americano at sunset.">
 </p>
 
 <h3 align="center">Nursyasya Aina &nbsp;·&nbsp; Software Development &amp; Data Analytics</h3>
 
 <p align="center">
-  <a href="https://portfolio-syusyis-projects.vercel.app/"><img src="pixels/portfolio.png" width="130" alt="Visit my portfolio"></a>
-  <a href="https://www.linkedin.com/in/nursyasya-aina"><img src="pixels/linkedin.png" width="120" alt="Connect on LinkedIn"></a>
-  <a href="https://github.com/syasy00?tab=repositories"><img src="pixels/github.png" width="101" alt="Browse my repositories"></a>
-  <a href="https://portfolio-syusyis-projects.vercel.app/#contact"><img src="pixels/contact.png" width="111" alt="Contact me"></a>
+  <a href="https://portfolio-syusyis-projects.vercel.app/"><img src="portfolio.png" width="130" alt="Visit my portfolio"></a>
+  <a href="https://www.linkedin.com/in/nursyasya-aina"><img src="linkedin.png" width="120" alt="Connect on LinkedIn"></a>
+  <a href="https://github.com/syasy00?tab=repositories"><img src="github.png" width="101" alt="Browse my repositories"></a>
+  <a href="https://portfolio-syusyis-projects.vercel.app/#contact"><img src="contact.png" width="111" alt="Contact me"></a>
 </p>
 
 I'm a Computer Science graduate from **Universiti Utara Malaysia** specialising in **Human-Centered Computing**. When I build software, I like to start with one question. *Which part of your day would you happily hand over to a computer?*
@@ -26,7 +26,7 @@ It's a little nod to <a href="https://github.com/syasy00/TurtleMobileApp"><stron
 
 <table>
   <tr>
-    <td align="center" width="88"><a href="https://github.com/syasy00/TurtleMobileApp"><img src="pixels/shell.png" width="68" alt="SmartShell"></a></td>
+    <td align="center" width="88"><a href="https://github.com/syasy00/TurtleMobileApp"><img src="shell.png" width="68" alt="SmartShell"></a></td>
     <td>
       <a href="https://github.com/syasy00/TurtleMobileApp"><strong>SmartShell ↗</strong></a><br>
       <em>How warm is a turtle nest right now?</em> My Flutter app shows researchers live temperature and humidity readings from a sensor in the nest.<br>
@@ -34,7 +34,7 @@ It's a little nod to <a href="https://github.com/syasy00/TurtleMobileApp"><stron
     </td>
   </tr>
   <tr>
-    <td align="center" width="88"><a href="https://portfolio-syusyis-projects.vercel.app/#projects"><img src="pixels/audit.png" width="68" alt="IPQC Tracker"></a></td>
+    <td align="center" width="88"><a href="https://portfolio-syusyis-projects.vercel.app/#projects"><img src="audit.png" width="68" alt="IPQC Tracker"></a></td>
     <td>
       <a href="https://portfolio-syusyis-projects.vercel.app/#projects"><strong>IPQC Tracker ↗</strong></a><br>
       <em>Which quality findings still need attention?</em> Reviewers can filter open findings, follow corrective actions and see who changed a record. I built and tested the tracker during my internship.<br>
@@ -42,7 +42,7 @@ It's a little nod to <a href="https://github.com/syasy00/TurtleMobileApp"><stron
     </td>
   </tr>
   <tr>
-    <td align="center" width="88"><a href="https://github.com/syasy00/Malaysia_Foreign_Arrival_Dashboard"><img src="pixels/trends.png" width="68" alt="Malaysia Foreign Arrival Dashboard"></a></td>
+    <td align="center" width="88"><a href="https://github.com/syasy00/Malaysia_Foreign_Arrival_Dashboard"><img src="trends.png" width="68" alt="Malaysia Foreign Arrival Dashboard"></a></td>
     <td>
       <a href="https://github.com/syasy00/Malaysia_Foreign_Arrival_Dashboard"><strong>Malaysia Foreign Arrival Dashboard ↗</strong></a><br>
       <em>How did travel to Malaysia change between 2020 and 2023?</em> Compare monthly arrivals by country, explore seasonal patterns and see what the forecasting model predicts.<br>
@@ -50,7 +50,7 @@ It's a little nod to <a href="https://github.com/syasy00/TurtleMobileApp"><stron
     </td>
   </tr>
   <tr>
-    <td align="center" width="88"><a href="https://github.com/syasy00/VirtualMouse"><img src="pixels/mouse.png" width="68" alt="VirtualMouse"></a></td>
+    <td align="center" width="88"><a href="https://github.com/syasy00/VirtualMouse"><img src="mouse.png" width="68" alt="VirtualMouse"></a></td>
     <td>
       <a href="https://github.com/syasy00/VirtualMouse"><strong>VirtualMouse ↗</strong></a><br>
       <em>Can a pinch become a mouse click?</em> A webcam tracks your fingertips. Move your hand to steer the cursor and pinch your thumb and index finger together to click.<br>
@@ -58,7 +58,7 @@ It's a little nod to <a href="https://github.com/syasy00/TurtleMobileApp"><stron
     </td>
   </tr>
   <tr>
-    <td align="center" width="88"><a href="https://github.com/syasy00/SmartEcoRain"><img src="pixels/rain.png" width="68" alt="SmartEcoRain"></a></td>
+    <td align="center" width="88"><a href="https://github.com/syasy00/SmartEcoRain"><img src="rain.png" width="68" alt="SmartEcoRain"></a></td>
     <td>
       <a href="https://github.com/syasy00/SmartEcoRain"><strong>SmartEcoRain ↗</strong></a><br>
       <em>Is there room for the next downpour?</em> The system collects rainwater automatically. A mobile dashboard shows the tank level and lets you switch the pump on or off remotely.<br>
